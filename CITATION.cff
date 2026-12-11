@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+type: software
+title: "Gate-based GWNet"
+authors:
+  - name: "Gate-based GWNet contributors"
+repository-code: "https://github.com/cynara517/Gate-based-GWNet-for-process-quality-filter-and-multioutput-prediction"
+preferred-citation:
+  type: article
+  title: "Gate-based GWNet for process quality filter and multioutput prediction"
+  authors:
+    - family-names: "Chen"
+      given-names: "Shifan"
+    - family-names: "He"
+      given-names: "Qunshan"
+    - family-names: "Tu"
+      given-names: "Peiyan"
+    - family-names: "Qiao"
+      given-names: "Simengxu"
+    - family-names: "Zhang"
+      given-names: "He"
+    - family-names: "Liu"
+      given-names: "Xinggao"
+  journal: "Expert Systems with Applications"
+  volume: 264
+  year: 2025
+  start: 125921
+  doi: "10.1016/j.eswa.2024.125921"
+  url: "https://doi.org/10.1016/j.eswa.2024.125921"
